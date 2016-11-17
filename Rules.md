@@ -5,7 +5,7 @@
 
 2) This is something you will use in nearly every project?
 
-3) This is not going to weight the project down?
+3) This is not going to weigh the project down?
 
 4) This feature would promote good design?
 
