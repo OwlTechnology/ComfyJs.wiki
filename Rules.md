@@ -11,5 +11,5 @@
 
 5) This would make  Paul Lewis happy?
 
-
+**Side note:** Keep the minified file size less than 80kbs or we are no better than JQuery
 ![Our lord and savior](https://pbs.twimg.com/profile_images/692819773147652096/sHmbiKlK_400x400.jpg)
