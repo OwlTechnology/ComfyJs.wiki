@@ -1,5 +1,5 @@
-### Rules for add features. 
-## If you can answer yes to all of these then add the issue and build the feature!
+# Rules for add features. 
+### If you can answer yes to all of these then add the issue and build the feature!
 
 1) This shouldn't be a side module? 
 
