@@ -1,4 +1,4 @@
-### Your friend for doing one of the most essential tasks of modern web apps, Ajax.
+## $http is used for ajax calls. 
 
 ```Javascript
 $http({ 
