@@ -10,7 +10,7 @@
 
 5) Write your unit tests
 
-6) Create/Update your demo/example page for your feature
+6) Create/Update your example page for your feature
 
 7) Make sure you're not breaking the build
 
