@@ -11,6 +11,8 @@ $http({
 });
 ```
 
+All ajax calls are done asynchronously and all functions are treated like callbacks. 
+
 ## $http arguments
 
 ###`method`
