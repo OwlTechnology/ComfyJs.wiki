@@ -16,6 +16,6 @@
 
 8) Make a pull request and merge everything together. 
 
-9) Close out our issue
+9) Close out your issue
 
 10) Feel proud that you stepped through the whole process and are a better programmer for it. 
