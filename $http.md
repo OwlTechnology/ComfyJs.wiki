@@ -6,8 +6,8 @@ $http({
      url: string, 
      data: string|object, 
      dataType: string, 
-     success: function, 
-     error: function 
+     success: function(response: object), 
+     error: function(response: object) 
 });
 ```
 
